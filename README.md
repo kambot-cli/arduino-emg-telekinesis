@@ -1,4 +1,4 @@
-# Arduino EMG 'Telekinesis' Prototype
+# Arduino EMG "Telekinesis" Prototype
 
 A rapid proof-of-concept hardware prototype that reads electrical signals from arm muscles (Electromyography / EMG) and uses them to activate an electromagnet—letting you pick up or move metal objects just by flexing.
 
